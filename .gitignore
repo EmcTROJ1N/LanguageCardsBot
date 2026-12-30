@@ -89,8 +89,8 @@ docker-compose.env
 ####################################
 # Entity Framework
 ####################################
-Migrations/
-!Migrations/*.cs
+**/Migrations/*
+!**/Migrations/*.cs
 
 ####################################
 # Local design docs (personal notes, not tracked)
